@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://giiguuuuulen.github.io/octospark/sitemap.xml
